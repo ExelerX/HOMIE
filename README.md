@@ -20,6 +20,9 @@ Die neueste Version liegt immer unter
 1. `HOMIE_<Version>.apk` auf dem Handy laden und öffnen.
 2. Android fragt beim ersten Mal, ob der Browser Apps installieren darf. Erlauben.
 
+Echte HOMIE-APKs sind mit diesem Zertifikat unterschrieben (SHA-256):
+`93:DB:EC:03:AF:40:AE:DF:BD:79:1C:7E:BC:3A:09:71:41:91:23:FD:52:8B:24:1F:FD:9C:CD:39:FC:79:89:9D`
+
 **iPhone:** noch nicht verfügbar.
 
 ## Updates
